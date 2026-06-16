@@ -46,3 +46,10 @@ multithreading
 Multithreading is a programming and execution model that allows a single process to be divided into multiple independent execution units (threads). By doing this, programs can perform multiple tasks concurrently, maximizing CPU core usage and keeping applications responsive while executing heavy background operations.
 
 array
+An array refers to a collection or systematic arrangement of items. Depending on the context, it generally falls into one of three main categories:
+1. Computer Science & ProgrammingIn programming, an array is a fundamental data structure used to store a collection of elements of the same data type in contiguous memory locations.Indexed Storage: Each item in an array is assigned a numeric index (usually starting at 0 or 1), allowing for instant, direct access to any element.Use Cases: Ideal for storing a list of items (like a list of names or scores), sorting data, and building more complex structures like queues and hash tables.
+2. MathematicsIn math, an array often refers to an ordered arrangement of numbers in rows and columns, widely used as a visual model for multiplication and division.Concept: A rectangular grid of objects where the number of rows represents groups, and the number of columns represents items per group.
+3. Example: 3 × 4 array consists of 3 rows with 4 items each, resulting in a total of 12 items.
+4. 3. Everyday LanguageOutside of technology and math, "array" means an impressive, large, or beautiful display of items lined up in an orderly fashion.Example: "A stunning array of artifacts." or "A whole array of problems."
+
+
